@@ -1,0 +1,95 @@
+{
+  "projectType": "saas",
+  "projectName": "Product Pulse",
+  "projectDescription": "A configurable community feedback aggregator that continuously ingests, classifies, and analyzes user feedback from Reddit and YouTube to help product teams identify trends and insights.",
+  "theme": "palm",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/products",
+              "concepts/scout-runs",
+              "concepts/categories",
+              "concepts/trends"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/dashboard",
+              "features/feedback-browser",
+              "features/trend-analysis",
+              "features/scheduling"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/local",
+              "deployment/modal",
+              "deployment/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/products",
+              "api/scout",
+              "api/feedback",
+              "api/trends"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-source feedback aggregation from Reddit and YouTube",
+    "LLM-powered automatic classification into actionable categories",
+    "Real-time trend detection with spike analysis",
+    "Clean dashboard for product teams with filtering and search",
+    "Scheduled and manual scout runs with configurable sources",
+    "RESTful API with comprehensive filtering and pagination"
+  ],
+  "publicApiSurface": [
+    "GET /products - List all active products",
+    "POST /products - Create a new product configuration",
+    "GET /products/{product_id} - Get product details",
+    "PUT /products/{product_id} - Update product configuration",
+    "DELETE /products/{product_id} - Soft delete a product",
+    "GET /products/{product_id}/summary - Get product summary stats",
+    "POST /products/{product_id}/scout - Trigger manual scout run",
+    "GET /products/{product_id}/scout-runs - List scout run history",
+    "GET /scout-runs/{run_id} - Get scout run details",
+    "GET /products/{product_id}/feedback - List classified feedback with filters",
+    "GET /feedback/{feedback_id} - Get feedback item details",
+    "GET /products/{product_id}/trends - Get trending topics",
+    "GET /health - Health check endpoint"
+  ]
+}
